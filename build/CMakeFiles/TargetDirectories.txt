@@ -1,0 +1,4 @@
+/home/moustafa-amin/gtest-demo/build/CMakeFiles/test_prime.dir
+/home/moustafa-amin/gtest-demo/build/CMakeFiles/test.dir
+/home/moustafa-amin/gtest-demo/build/CMakeFiles/edit_cache.dir
+/home/moustafa-amin/gtest-demo/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,6 @@
+PrimeFactorTest.HandlesOne 2 0.00144796
+PrimeFactorTest.HandlesPrimeNumber 2 0.00112576
+PrimeFactorTest.HandlesCompositeNumber 2 0.00107926
+PrimeFactorTest.HandlesPowerOfPrime 2 0.00143403
+PrimeFactorTest.HandlesLargerNumber 1 0.00231877
+---
